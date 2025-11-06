@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>vive colombia | Turismo</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <meta name="desciption" content="sitio de turismo con HTML y CSS: destinos de colombia, galeria de imagenes, enlaces utiles y mapa.">
+</head>
+<body>
+ <nav class="nav">
+    <div class="container inner">
+        <a class="brand" href="index.html">
+            <span class="logo" aria-hidden="true"></span>
+        <span>vive colombia</span>
+        </a>
+        <div class="menu" role="navegation" aria-label="principal">
+            <a href="index.html">inicio</a>
+            <a href="destinos.html">destinos</a>
+            <a href="#galeria">galeria</a>
+            <a href="#enlaces">enlaces utiles</a>
+        </div>
+    </div>
+ </nav>
+    
+    <header class="hero" role="banner">
+        <img src="../images/hero.webp" alt="paisaje colombiano con montañas y mar">
+        <div class="overlay">
+            <div class="container">
+                <h1>explora colombia</h1>
+                <p>un sitio wep de sitios turisticos de colombia, donde podras ver los lugares mas visitados de colombia,.</p>
+                <p><a class="btn" href="destinos.html">ver destinos destacados</a></p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-container" id="destacados">
+            <h2>destinos</h2>
+            <div class="grid">
+                <article class="card">
+                    <img src="../images/imagen1.webp" alt="murallas y ciudad antigua de cartagena de indias">
+                    <div class="p">
+                        <div>
+                            <span class="badge">sol y playa</span>
+                            <span class="badge">historia</span>
+                        </div>
+                        <h3>cartagena de indias</h3>
+                        <p>piedra, mar y sabor. un clasico para quienes buscan cultura e islas cercanas como baru y rosario</p>
+                        <p><a href="destinos.html#cartagena">ver mas →</a></p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="../images/imagen2.webp" alt="paisaje cafetero con montañas y cafetales">
+                    <div class="p">
+                        <div>
+                            <span class="badge">naturaleza</span>
+                            <span class="badge">cafe</span>
+                        </div>
+                        <h3>eje cafetero</h3>
+                        <p>senderos, miradores y fincas cafeteras. imperdinle el valle del cocora y sus palmas de cera.</p>
+                        <p><a href="destinos.html#cafetero">ver mas →</a></p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="../images/imagen3.webp" alt="playas de arena blanca y mar turquesa en san andres">
+                    <div class="p">
+                        <div>
+                            <span class="badge">islas</span>
+                            <span class="badge">snorkel</span>
+                        </div>
+                        <h3>san andres</h3>
+                        <p>el mar de siete colores te espera con arrecifes y cayos para disfrutar</p>
+                        <p><a href="destinos.html#sanandres">ver mas →</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section container" id="galeria">
+            <h2>galeria</h2>
+            <div class="grid">
+                <img class="card" src="../images/imagen1.webp" alt="foto de cartagena">
+                <img class="card" src="../images/imagen2.webp" alt="foto del eje cafetero">
+                <img class="card" src="../images/imagen3.webp" alt="foto de san andres">
+                <img class="card" src="../images/mapa.webp" alt="mapa y rutas de viaje">
+            </div>
+        </section>
+
+        <section class="section container" id="enlaces">
+            <h2>enlaces utiles</h2>
+            <ul>
+                <li><a href="https://www.aerocivil.gov.co/" target="_blank" rel="noopener">aeronautica civil de colombia</a></li>
+                <li><a href="https://wwwcolombia.travel/es" target="_blank" rel="noopener">oficina de turismo - colombia.travel</a></li>
+                <li><a href="https://moovitapp.com" target="_blank" rel="noopener">movit (rutas de transporte)</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container cols">
+            <div class="cols">
+                <div>
+                    <h4>vive colombia</h4>
+                    <p>proyecto educativo para practicar <strong>HTML</strong> y control de versiones con <strong>Git</strong></p>
+                </div>
+                <div>
+                    <h4>secciones</h4>
+                    <ul>
+                        <li><a href="#destacados">destacados</a></li>
+                        <li><a href="#galeria">galeria</a></li>
+                        <li><a href="#enlaces">enlaces</a></li>
+                    </ul>
+                </div>
+                <div>
+                  <h4>mas recursos</h4>
+                     <ul>
+                        <li><a href="destinos.html">destinos</a></li>
+                     </ul>
+                </div>
+            </div>
+            <p class="footer-note">© 2025 aula de tecnologia</p>
+        </div>
+    </footer>
+</body>
+</html>
