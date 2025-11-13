@@ -3,13 +3,13 @@
   ==========================================================*/
 :root{
 /* base */
---color-bg: #ffffff;
+--color-bg: #a9e194;
 --color-text: #1a1a1a;
 --color-muted-text: #6b7280;
 
 /* marca*/
---color-primary: #0f4c5c;  /* azul petroleo ( oceano profundo ) */
---color-accent: #2ca58d;  /* verde esmeralda ( selva ) */
+--color-primary: #4e261a;  
+--color-accent: #0b334b;  
 --color-warm: #f1c27d;  /* arena calida */
 --color-light: #f7fafc;  /* fondo suave */
 
